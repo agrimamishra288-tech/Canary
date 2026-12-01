@@ -1,0 +1,6 @@
+{
+  "name": "CanaryTrap",
+  "description": "Live honeypot and deception-based intrusion monitor with Express middleware chaining, EventEmitter & Socket.IO real-time telemetry, MongoDB aggregations, and AI-generated MITRE ATT&CK threat briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
